@@ -1,0 +1,17 @@
+import 'package:flutter/material.dart';
+
+class EmptyView extends StatelessWidget {
+  final String message;
+
+  const EmptyView({super.key, this.message = 'Ոչինչ չի գտնվել'});
+
+  @override
+  Widget build(BuildContext context) {
+    return Center(
+      child: Text(
+        message,
+        style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w500),
+      ),
+    );
+  }
+}
