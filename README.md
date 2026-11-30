@@ -1,17 +1,45 @@
+
 # my_recipes
 
-A new Flutter project.
+A Flutter application for discovering and exploring recipes using the DummyJSON API.
+
+## Features
+
+- Fetch recipes from a REST API.
+- View recipe details.
+- Search recipes by name.
+- Display ingredients and cooking instructions.
+- Loading, error, and empty states.
+
+## Technologies
+
+- Flutter
+- Dart
+- HTTP package
+- DummyJSON API
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+1. Clone the repository.
+2. Install dependencies:
 
-A few resources to get you started if this is your first Flutter project:
+   ```bash
+   flutter pub get
+   ```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+3. Run the application:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+   ```bash
+   flutter run
+   ```
+
+## API
+
+This project uses the [DummyJSON Recipes API](https://dummyjson.com/recipes).
+
+## Project Structure
+
+- `lib/models` — recipe data model.
+- `lib/repositories` — API and data management.
+- `lib/screens` — application screens.
+- `lib/widgets` — reusable UI components.
